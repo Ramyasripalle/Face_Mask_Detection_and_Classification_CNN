@@ -162,7 +162,7 @@ Face_Mask_Detection_and_Classification_CNN/
 
 ### 1. Clone Repository & Navigate
 ```bash
-git clone https://github.com/YourUsername/Face_Mask_Detection_and_Classification_CNN.git
+git clone https://github.com/Ramyasripalle/Face_Mask_Detection_and_Classification_CNN.git
 cd Face_Mask_Detection_and_Classification_CNN
 ```
 
